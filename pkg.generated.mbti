@@ -2,153 +2,153 @@
 package "Milky2018/gamepad"
 
 // Values
-pub const AXIS_COUNT : Int = 9
+pub const AXIS_COUNT : Int32 = 9
 
-pub const AXIS_DPADX : Int = 65593
+pub const AXIS_DPADX : Int32 = 65593
 
-pub const AXIS_DPADY : Int = 65594
+pub const AXIS_DPADY : Int32 = 65594
 
-pub const AXIS_LEFTZ : Int = 65536
+pub const AXIS_LEFTZ : Int32 = 65536
 
-pub const AXIS_LSTICKX : Int = 65584
+pub const AXIS_LSTICKX : Int32 = 65584
 
-pub const AXIS_LSTICKY : Int = 65585
+pub const AXIS_LSTICKY : Int32 = 65585
 
-pub const AXIS_LT : Int = 65536
+pub const AXIS_LT : Int32 = 65536
 
-pub const AXIS_LT2 : Int = 131269
+pub const AXIS_LT2 : Int32 = 131269
 
-pub const AXIS_RIGHTZ : Int = 65536
+pub const AXIS_RIGHTZ : Int32 = 65536
 
-pub const AXIS_RSTICKX : Int = 65586
+pub const AXIS_RSTICKX : Int32 = 65586
 
-pub const AXIS_RSTICKY : Int = 65589
+pub const AXIS_RSTICKY : Int32 = 65589
 
-pub const AXIS_RT : Int = 65536
+pub const AXIS_RT : Int32 = 65536
 
-pub const AXIS_RT2 : Int = 131268
+pub const AXIS_RT2 : Int32 = 131268
 
-pub const BTN_C : Int = 589844
+pub const BTN_C : Int32 = 589844
 
-pub const BTN_DPAD_DOWN : Int = 589841
+pub const BTN_DPAD_DOWN : Int32 = 589841
 
-pub const BTN_DPAD_LEFT : Int = 589842
+pub const BTN_DPAD_LEFT : Int32 = 589842
 
-pub const BTN_DPAD_RIGHT : Int = 589843
+pub const BTN_DPAD_RIGHT : Int32 = 589843
 
-pub const BTN_DPAD_UP : Int = 589840
+pub const BTN_DPAD_UP : Int32 = 589840
 
-pub const BTN_EAST : Int = 589826
+pub const BTN_EAST : Int32 = 589826
 
-pub const BTN_LT : Int = 589831
+pub const BTN_LT : Int32 = 589831
 
-pub const BTN_LT2 : Int = 589833
+pub const BTN_LT2 : Int32 = 589833
 
-pub const BTN_LTHUMB : Int = 589838
+pub const BTN_LTHUMB : Int32 = 589838
 
-pub const BTN_MODE : Int = 589837
+pub const BTN_MODE : Int32 = 589837
 
-pub const BTN_NORTH : Int = 589829
+pub const BTN_NORTH : Int32 = 589829
 
-pub const BTN_RT : Int = 589832
+pub const BTN_RT : Int32 = 589832
 
-pub const BTN_RT2 : Int = 589834
+pub const BTN_RT2 : Int32 = 589834
 
-pub const BTN_RTHUMB : Int = 589839
+pub const BTN_RTHUMB : Int32 = 589839
 
-pub const BTN_SELECT : Int = 589835
+pub const BTN_SELECT : Int32 = 589835
 
-pub const BTN_SOUTH : Int = 589825
+pub const BTN_SOUTH : Int32 = 589825
 
-pub const BTN_START : Int = 589836
+pub const BTN_START : Int32 = 589836
 
-pub const BTN_WEST : Int = 589828
+pub const BTN_WEST : Int32 = 589828
 
-pub const BTN_Z : Int = 589845
+pub const BTN_Z : Int32 = 589845
 
-pub const BUTTON_COUNT : Int = 20
+pub const BUTTON_COUNT : Int32 = 20
 
-pub const LEGACY_AXIS_DPADX : Int = 106
+pub const LEGACY_AXIS_DPADX : Int32 = 106
 
-pub const LEGACY_AXIS_DPADY : Int = 107
+pub const LEGACY_AXIS_DPADY : Int32 = 107
 
-pub const LEGACY_AXIS_LEFTZ : Int = 102
+pub const LEGACY_AXIS_LEFTZ : Int32 = 102
 
-pub const LEGACY_AXIS_LSTICKX : Int = 100
+pub const LEGACY_AXIS_LSTICKX : Int32 = 100
 
-pub const LEGACY_AXIS_LSTICKY : Int = 101
+pub const LEGACY_AXIS_LSTICKY : Int32 = 101
 
-pub const LEGACY_AXIS_LT : Int = 109
+pub const LEGACY_AXIS_LT : Int32 = 109
 
-pub const LEGACY_AXIS_LT2 : Int = 111
+pub const LEGACY_AXIS_LT2 : Int32 = 111
 
-pub const LEGACY_AXIS_RIGHTZ : Int = 105
+pub const LEGACY_AXIS_RIGHTZ : Int32 = 105
 
-pub const LEGACY_AXIS_RSTICKX : Int = 103
+pub const LEGACY_AXIS_RSTICKX : Int32 = 103
 
-pub const LEGACY_AXIS_RSTICKY : Int = 104
+pub const LEGACY_AXIS_RSTICKY : Int32 = 104
 
-pub const LEGACY_AXIS_RT : Int = 108
+pub const LEGACY_AXIS_RT : Int32 = 108
 
-pub const LEGACY_AXIS_RT2 : Int = 110
+pub const LEGACY_AXIS_RT2 : Int32 = 110
 
-pub const LEGACY_BTN_C : Int = 2
+pub const LEGACY_BTN_C : Int32 = 2
 
-pub const LEGACY_BTN_DPAD_DOWN : Int = 16
+pub const LEGACY_BTN_DPAD_DOWN : Int32 = 16
 
-pub const LEGACY_BTN_DPAD_LEFT : Int = 17
+pub const LEGACY_BTN_DPAD_LEFT : Int32 = 17
 
-pub const LEGACY_BTN_DPAD_RIGHT : Int = 18
+pub const LEGACY_BTN_DPAD_RIGHT : Int32 = 18
 
-pub const LEGACY_BTN_DPAD_UP : Int = 15
+pub const LEGACY_BTN_DPAD_UP : Int32 = 15
 
-pub const LEGACY_BTN_EAST : Int = 1
+pub const LEGACY_BTN_EAST : Int32 = 1
 
-pub const LEGACY_BTN_LT : Int = 6
+pub const LEGACY_BTN_LT : Int32 = 6
 
-pub const LEGACY_BTN_LT2 : Int = 8
+pub const LEGACY_BTN_LT2 : Int32 = 8
 
-pub const LEGACY_BTN_LTHUMB : Int = 13
+pub const LEGACY_BTN_LTHUMB : Int32 = 13
 
-pub const LEGACY_BTN_MODE : Int = 12
+pub const LEGACY_BTN_MODE : Int32 = 12
 
-pub const LEGACY_BTN_NORTH : Int = 3
+pub const LEGACY_BTN_NORTH : Int32 = 3
 
-pub const LEGACY_BTN_RT : Int = 7
+pub const LEGACY_BTN_RT : Int32 = 7
 
-pub const LEGACY_BTN_RT2 : Int = 9
+pub const LEGACY_BTN_RT2 : Int32 = 9
 
-pub const LEGACY_BTN_RTHUMB : Int = 14
+pub const LEGACY_BTN_RTHUMB : Int32 = 14
 
-pub const LEGACY_BTN_SELECT : Int = 10
+pub const LEGACY_BTN_SELECT : Int32 = 10
 
-pub const LEGACY_BTN_SOUTH : Int = 0
+pub const LEGACY_BTN_SOUTH : Int32 = 0
 
-pub const LEGACY_BTN_START : Int = 11
+pub const LEGACY_BTN_START : Int32 = 11
 
-pub const LEGACY_BTN_WEST : Int = 4
+pub const LEGACY_BTN_WEST : Int32 = 4
 
-pub const LEGACY_BTN_Z : Int = 5
+pub const LEGACY_BTN_Z : Int32 = 5
 
-pub const PAGE_BUTTON : Int = 0x09
+pub const PAGE_BUTTON : Int32 = 0x09
 
-pub const PAGE_GENERIC_DESKTOP : Int = 0x01
+pub const PAGE_GENERIC_DESKTOP : Int32 = 0x01
 
-pub const PAGE_SIMULATION : Int = 0x02
+pub const PAGE_SIMULATION : Int32 = 0x02
 
 pub fn axis_dpad_to_button(Event?, Gil) -> Event?
 
-pub fn axis_from_code(Int) -> Axis?
+pub fn axis_from_code(Int32) -> Axis?
 
-pub fn axis_or_btn_from_code(Int) -> AxisOrBtn?
+pub fn axis_or_btn_from_code(Int32) -> AxisOrBtn?
 
-pub fn axis_value(AxisInfo, Int, Axis) -> Double
+pub fn axis_value(AxisInfo, Int32, Axis) -> Double
 
-pub fn btn_value(AxisInfo, Int) -> Double
+pub fn btn_value(AxisInfo, Int32) -> Double
 
-pub fn button_from_code(Int) -> Button?
+pub fn button_from_code(Int32) -> Button?
 
-pub fn ceil_div(UInt, UInt) -> UInt
+pub fn ceil_div(UInt32, UInt32) -> UInt32
 
 pub fn clamp(Double, Double, Double) -> Double
 
@@ -156,17 +156,17 @@ pub fn deadzone(Event?, Gil) -> Event?
 
 pub fn decode_native_event(Bytes) -> NativeEvent?
 
-pub fn default_axis_code(Axis) -> Int?
+pub fn default_axis_code(Axis) -> Int32?
 
-pub fn default_button_code(Button) -> Int?
+pub fn default_button_code(Button) -> Int32?
 
 pub fn filter_ev(Event?, (Event?, Gil) -> Event?, Gil) -> Event?
 
-pub fn hid_code(Int, Int) -> Int
+pub fn hid_code(Int32, Int32) -> Int32
 
-pub fn hid_page(Int) -> Int
+pub fn hid_page(Int32) -> Int32
 
-pub fn hid_usage(Int) -> Int
+pub fn hid_usage(Int32) -> Int32
 
 pub fn jitter(Event?, Gil, Double) -> Event?
 
@@ -185,13 +185,13 @@ type GilError
 pub fn GilError::is_invalid_axis_to_btn(Self) -> Bool
 
 type MappingError
-pub fn MappingError::invalid_code(Self) -> Int?
+pub fn MappingError::invalid_code(Self) -> Int32?
 
 type ParseSdlMappingError
 
 type ParserError
 pub fn ParserError::kind(Self) -> ParserErrorKind
-pub fn ParserError::position(Self) -> Int
+pub fn ParserError::position(Self) -> Int32
 
 type UuidError
 
@@ -209,7 +209,7 @@ pub(all) enum Axis {
 }
 pub fn Axis::is_stick(Self) -> Bool
 pub fn Axis::second_axis(Self) -> Self?
-pub fn Axis::to_index(Self) -> Int
+pub fn Axis::to_index(Self) -> Int32
 
 pub struct AxisData {
   last_event_ts : Int64
@@ -221,11 +221,11 @@ pub fn AxisData::timestamp(Self) -> Int64
 pub fn AxisData::value(Self) -> Double
 
 pub struct AxisInfo {
-  min : Int
-  max : Int
-  deadzone : Int?
+  min : Int32
+  max : Int32
+  deadzone : Int32?
 }
-pub fn AxisInfo::new(Int, Int, Int?) -> Self
+pub fn AxisInfo::new(Int32, Int32, Int32?) -> Self
 
 pub(all) enum AxisOrBtn {
   Axis(Axis)
@@ -249,8 +249,8 @@ pub struct BaseEffect {
 pub fn BaseEffect::default() -> Self
 
 pub(all) enum BaseEffectType {
-  Weak(Int)
-  Strong(Int)
+  Weak(Int32)
+  Strong(Int32)
 }
 
 pub(all) enum Button {
@@ -280,7 +280,7 @@ pub fn Button::is_dpad(Self) -> Bool
 pub fn Button::is_menu(Self) -> Bool
 pub fn Button::is_stick(Self) -> Bool
 pub fn Button::is_trigger(Self) -> Bool
-pub fn Button::to_index(Self) -> Int
+pub fn Button::to_index(Self) -> Int32
 
 pub struct ButtonData {
   last_event_ts : Int64
@@ -308,7 +308,7 @@ pub fn DistanceModel::validate(Self) -> Unit raise DistanceModelError
 
 pub struct Effect {
   gil : Gil
-  effect_token : Int
+  effect_token : Int32
   mut gamepads : Array[GamepadId]
   strong : Double
   weak : Double
@@ -354,12 +354,12 @@ pub fn EffectBuilder::repeat(Self, FfRepeat) -> Self
 pub fn EffectBuilder::rumble(Self, Double, Double) -> Self
 
 pub struct Envelope {
-  attack_length : Int
+  attack_length : Int32
   attack_level : Double
-  fade_length : Int
+  fade_length : Int32
   fade_level : Double
 }
-pub fn Envelope::at(Self, Int, Int) -> Double
+pub fn Envelope::at(Self, Int32, Int32) -> Double
 pub fn Envelope::default() -> Self
 
 pub struct Event {
@@ -376,11 +376,11 @@ pub fn Event::new(GamepadId, EventType) -> Self
 pub fn Event::time(Self) -> Int64
 
 pub(all) enum EventType {
-  ButtonPressed(Button, Int)
-  ButtonRepeated(Button, Int)
-  ButtonReleased(Button, Int)
-  ButtonChanged(Button, Double, Int)
-  AxisChanged(Axis, Double, Int)
+  ButtonPressed(Button, Int32)
+  ButtonRepeated(Button, Int32)
+  ButtonReleased(Button, Int32)
+  ButtonChanged(Button, Double, Int32)
+  AxisChanged(Axis, Double, Int32)
   Connected
   Disconnected
   Dropped
@@ -398,15 +398,15 @@ pub struct Gamepad {
   gil : Gil
   id : GamepadId
 }
-pub fn Gamepad::axes(Self) -> Array[Int]
-pub fn Gamepad::axis_code(Self, Axis) -> Int?
+pub fn Gamepad::axes(Self) -> Array[Int32]
+pub fn Gamepad::axis_code(Self, Axis) -> Int32?
 pub fn Gamepad::axis_data(Self, Axis) -> AxisData?
-pub fn Gamepad::axis_info(Self, Int) -> AxisInfo?
-pub fn Gamepad::axis_or_btn_name(Self, Int) -> AxisOrBtn?
-pub fn Gamepad::button_code(Self, Button) -> Int?
+pub fn Gamepad::axis_info(Self, Int32) -> AxisInfo?
+pub fn Gamepad::axis_or_btn_name(Self, Int32) -> AxisOrBtn?
+pub fn Gamepad::button_code(Self, Button) -> Int32?
 pub fn Gamepad::button_data(Self, Button) -> ButtonData?
-pub fn Gamepad::buttons(Self) -> Array[Int]
-pub fn Gamepad::deadzone(Self, Int) -> Double?
+pub fn Gamepad::buttons(Self) -> Array[Int32]
+pub fn Gamepad::deadzone(Self, Int32) -> Double?
 pub fn Gamepad::id(Self) -> GamepadId
 pub fn Gamepad::is_connected(Self) -> Bool
 pub fn Gamepad::is_ff_supported(Self) -> Bool
@@ -417,12 +417,12 @@ pub fn Gamepad::mapping_source(Self) -> MappingSource
 pub fn Gamepad::name(Self) -> String
 pub fn Gamepad::os_name(Self) -> String
 pub fn Gamepad::power_info(Self) -> PowerInfo
-pub fn Gamepad::product_id(Self) -> Int?
+pub fn Gamepad::product_id(Self) -> Int32?
 pub fn Gamepad::set_listener_position(Self, (Double, Double, Double)) -> Unit raise FfError
 pub fn Gamepad::state(Self) -> GamepadState
 pub fn Gamepad::uuid(Self) -> Uuid
 pub fn Gamepad::value(Self, Axis) -> Double
-pub fn Gamepad::vendor_id(Self) -> Int?
+pub fn Gamepad::vendor_id(Self) -> Int32?
 
 pub struct GamepadData {
   state : GamepadState
@@ -430,36 +430,36 @@ pub struct GamepadData {
   mut mapping : Mapping
   mut name : String
   mut uuid : Uuid
-  mut vendor_id : Int?
-  mut product_id : Int?
+  mut vendor_id : Int32?
+  mut product_id : Int32?
   mut ff_supported : Bool
   mut listener_position : (Double, Double, Double)
   mut power_info : PowerInfo
-  mut axes : Array[Int]
-  mut buttons : Array[Int]
-  mut axis_info : Array[(Int, AxisInfo)]
-  deadzones : Array[(Int, Double)]
+  mut axes : Array[Int32]
+  mut buttons : Array[Int32]
+  mut axis_info : Array[(Int32, AxisInfo)]
+  deadzones : Array[(Int32, Double)]
   have_sent_nonzero_for_axis : Array[Bool]
 }
 
 pub struct GamepadId {
-  value : Int
+  value : Int32
 }
-pub fn GamepadId::GamepadId(Int) -> Self
-pub fn GamepadId::new(Int) -> Self
-pub fn GamepadId::value(Self) -> Int
+pub fn GamepadId::GamepadId(Int32) -> Self
+pub fn GamepadId::new(Int32) -> Self
+pub fn GamepadId::value(Self) -> Int32
 
 pub struct GamepadState {
-  buttons : Array[(Int, ButtonData)]
-  axes : Array[(Int, AxisData)]
+  buttons : Array[(Int32, ButtonData)]
+  axes : Array[(Int32, AxisData)]
 }
-pub fn GamepadState::axes_entries(Self) -> Array[(Int, AxisData)]
-pub fn GamepadState::axis_data(Self, Int) -> AxisData?
-pub fn GamepadState::button_data(Self, Int) -> ButtonData?
-pub fn GamepadState::buttons_entries(Self) -> Array[(Int, ButtonData)]
-pub fn GamepadState::is_pressed(Self, Int) -> Bool
+pub fn GamepadState::axes_entries(Self) -> Array[(Int32, AxisData)]
+pub fn GamepadState::axis_data(Self, Int32) -> AxisData?
+pub fn GamepadState::button_data(Self, Int32) -> ButtonData?
+pub fn GamepadState::buttons_entries(Self) -> Array[(Int32, ButtonData)]
+pub fn GamepadState::is_pressed(Self, Int32) -> Bool
 pub fn GamepadState::new() -> Self
-pub fn GamepadState::value(Self, Int) -> Double
+pub fn GamepadState::value(Self, Int32) -> Double
 
 pub struct Gil {
   mut counter : Int64
@@ -468,25 +468,25 @@ pub struct Gil {
   mut axis_to_btn_pressed : Double
   mut axis_to_btn_released : Double
   events : Array[Event]
-  mut events_head : Int
+  mut events_head : Int32
   gamepads_data : Array[GamepadData]
   mappings : MappingDb
   mut now_ms : Int64
-  mut next_effect_token : Int
+  mut next_effect_token : Int32
   ff_tick_base_ms : Int64
-  mut ff_tick : Int
+  mut ff_tick : Int32
   mut ff_dirty : Bool
   ff_effects : Array[FfEffectSource]
   mut ff_events : Array[Event]
-  mut ff_events_head : Int
+  mut ff_events_head : Int32
   backend : NativeBackend?
 }
-pub fn Gil::axis_code(Self, GamepadId, Axis) -> Int?
-pub fn Gil::axis_or_btn_name(Self, GamepadId, Int) -> AxisOrBtn?
-pub fn Gil::button_code(Self, GamepadId, Button) -> Int?
+pub fn Gil::axis_code(Self, GamepadId, Axis) -> Int32?
+pub fn Gil::axis_or_btn_name(Self, GamepadId, Int32) -> AxisOrBtn?
+pub fn Gil::button_code(Self, GamepadId, Button) -> Int32?
 pub fn Gil::connected_gamepad(Self, GamepadId) -> Gamepad?
 pub fn Gil::counter(Self) -> Int64
-pub fn Gil::deadzone(Self, GamepadId, Int) -> Double?
+pub fn Gil::deadzone(Self, GamepadId, Int32) -> Double?
 pub fn Gil::default_filters_enabled(Self) -> Bool
 pub fn Gil::gamepad(Self, GamepadId) -> Gamepad?
 pub fn Gil::gamepads(Self) -> Array[(GamepadId, Gamepad)]
@@ -496,14 +496,14 @@ pub fn Gil::is_connected(Self, GamepadId) -> Bool
 pub fn Gil::load_mappings(Self, String) -> Unit
 pub fn Gil::mapping(Self, GamepadId) -> Mapping?
 pub fn Gil::new() -> Self
-pub fn Gil::new_mock(Int, update_state? : Bool, default_filters? : Bool) -> Self
+pub fn Gil::new_mock(Int32, update_state? : Bool, default_filters? : Bool) -> Self
 pub fn Gil::new_native(update_state? : Bool, default_filters? : Bool) -> Self
 pub fn Gil::next_event(Self) -> Event?
 pub fn Gil::next_event_blocking(Self, Int64?) -> Event?
 pub fn Gil::poll(Self) -> Unit
 pub fn Gil::reset_counter(Self) -> Unit
 pub fn Gil::set_axis_to_btn(Self, Double, Double) -> Unit raise GilError
-pub fn Gil::set_deadzone(Self, GamepadId, Int, Double) -> Unit
+pub fn Gil::set_deadzone(Self, GamepadId, Int32, Double) -> Unit
 pub fn Gil::set_mapping(Self, GamepadId, Mapping) -> Unit
 pub fn Gil::set_mapping_data(Self, GamepadId, MappingData, name? : String?) -> String raise MappingError
 pub fn Gil::set_mapping_data_strict(Self, GamepadId, MappingData, name? : String?) -> String raise MappingError
@@ -521,7 +521,7 @@ pub struct GilBuilder {
   mut axis_to_btn_released : Double
   mut env_mappings : Bool
   mut included_mappings : Bool
-  mut mock_gamepad_count : Int
+  mut mock_gamepad_count : Int32
   mut use_native_backend : Bool
   mapping_inputs : Array[String]
 }
@@ -533,7 +533,7 @@ pub fn GilBuilder::new() -> Self
 pub fn GilBuilder::set_axis_to_btn(Self, Double, Double) -> Self
 pub fn GilBuilder::set_update_state(Self, Bool) -> Self
 pub fn GilBuilder::with_default_filters(Self, Bool) -> Self
-pub fn GilBuilder::with_mock_gamepad_count(Self, Int) -> Self
+pub fn GilBuilder::with_mock_gamepad_count(Self, Int32) -> Self
 pub fn GilBuilder::with_native_backend(Self, Bool) -> Self
 
 pub struct Jitter {
@@ -543,35 +543,35 @@ pub fn Jitter::filter(Self, Event?, Gil) -> Event?
 pub fn Jitter::new() -> Self
 
 pub struct Mapping {
-  mappings : Array[(Int, AxisOrBtn)]
+  mappings : Array[(Int32, AxisOrBtn)]
   mut name : String
   default : Bool
-  mut hats_mapped : Int
+  mut hats_mapped : Int32
 }
-pub fn Mapping::entries(Self) -> Array[(Int, AxisOrBtn)]
-pub fn Mapping::from_data(MappingData, Array[Int], Array[Int], String, Uuid) -> (Self, String) raise MappingError
-pub fn Mapping::hats_mapped(Self) -> Int
-pub fn Mapping::insert(Self, Int, AxisOrBtn) -> Unit
+pub fn Mapping::entries(Self) -> Array[(Int32, AxisOrBtn)]
+pub fn Mapping::from_data(MappingData, Array[Int32], Array[Int32], String, Uuid) -> (Self, String) raise MappingError
+pub fn Mapping::hats_mapped(Self) -> Int32
+pub fn Mapping::insert(Self, Int32, AxisOrBtn) -> Unit
 pub fn Mapping::is_default(Self) -> Bool
-pub fn Mapping::map(Self, Int) -> AxisOrBtn?
-pub fn Mapping::map_rev(Self, AxisOrBtn) -> Int?
+pub fn Mapping::map(Self, Int32) -> AxisOrBtn?
+pub fn Mapping::map_rev(Self, AxisOrBtn) -> Int32?
 pub fn Mapping::name(Self) -> String
 pub fn Mapping::new() -> Self
 pub fn Mapping::new_default() -> Self
-pub fn Mapping::parse_sdl_mapping(String, Array[Int], Array[Int]) -> Self raise ParseSdlMappingError
-pub fn Mapping::set_hats_mapped(Self, Int) -> Unit
+pub fn Mapping::parse_sdl_mapping(String, Array[Int32], Array[Int32]) -> Self raise ParseSdlMappingError
+pub fn Mapping::set_hats_mapped(Self, Int32) -> Unit
 
 pub struct MappingData {
-  buttons : Array[Int?]
-  axes : Array[Int?]
+  buttons : Array[Int32?]
+  axes : Array[Int32?]
 }
-pub fn MappingData::axis(Self, Axis) -> Int?
-pub fn MappingData::button(Self, Button) -> Int?
-pub fn MappingData::insert_axis(Self, Int, Axis) -> Int?
-pub fn MappingData::insert_btn(Self, Int, Button) -> Int?
+pub fn MappingData::axis(Self, Axis) -> Int32?
+pub fn MappingData::button(Self, Button) -> Int32?
+pub fn MappingData::insert_axis(Self, Int32, Axis) -> Int32?
+pub fn MappingData::insert_btn(Self, Int32, Button) -> Int32?
 pub fn MappingData::new() -> Self
-pub fn MappingData::remove_axis(Self, Axis) -> Int?
-pub fn MappingData::remove_button(Self, Button) -> Int?
+pub fn MappingData::remove_axis(Self, Axis) -> Int32?
+pub fn MappingData::remove_button(Self, Button) -> Int32?
 
 pub struct MappingDb {
   mappings : Array[(Uuid, String)]
@@ -580,7 +580,7 @@ pub fn MappingDb::add_env_mappings(Self) -> Unit
 pub fn MappingDb::add_included_mappings(Self) -> Unit
 pub fn MappingDb::get(Self, Uuid) -> String?
 pub fn MappingDb::insert(Self, String) -> Unit
-pub fn MappingDb::len(Self) -> Int
+pub fn MappingDb::len(Self) -> Int32
 pub fn MappingDb::new() -> Self
 
 pub enum MappingSource {
@@ -592,28 +592,28 @@ pub enum MappingSource {
 pub struct NativeBackend {
   owner : BackendOwner
 }
-pub fn NativeBackend::axes(Self, Int) -> Array[Int]
-pub fn NativeBackend::axis_info(Self, Int, Int) -> AxisInfo?
-pub fn NativeBackend::buttons(Self, Int) -> Array[Int]
-pub fn NativeBackend::gamepad_count(Self) -> Int
-pub fn NativeBackend::is_connected(Self, Int) -> Bool
-pub fn NativeBackend::is_ff_supported(Self, Int) -> Bool
-pub fn NativeBackend::last_gamepad_hint(Self) -> Int
-pub fn NativeBackend::name(Self, Int) -> String
+pub fn NativeBackend::axes(Self, Int32) -> Array[Int32]
+pub fn NativeBackend::axis_info(Self, Int32, Int32) -> AxisInfo?
+pub fn NativeBackend::buttons(Self, Int32) -> Array[Int32]
+pub fn NativeBackend::gamepad_count(Self) -> Int32
+pub fn NativeBackend::is_connected(Self, Int32) -> Bool
+pub fn NativeBackend::is_ff_supported(Self, Int32) -> Bool
+pub fn NativeBackend::last_gamepad_hint(Self) -> Int32
+pub fn NativeBackend::name(Self, Int32) -> String
 pub fn NativeBackend::new() -> Self
 pub fn NativeBackend::next_event(Self) -> NativeEvent?
 pub fn NativeBackend::poll(Self) -> Unit
-pub fn NativeBackend::poll_timeout(Self, Int) -> Unit
-pub fn NativeBackend::power_info(Self, Int) -> PowerInfo
-pub fn NativeBackend::product_id(Self, Int) -> Int?
-pub fn NativeBackend::set_rumble(Self, Int, Double, Double, Int) -> Bool
-pub fn NativeBackend::uuid_simple(Self, Int) -> String
-pub fn NativeBackend::vendor_id(Self, Int) -> Int?
+pub fn NativeBackend::poll_timeout(Self, Int32) -> Unit
+pub fn NativeBackend::power_info(Self, Int32) -> PowerInfo
+pub fn NativeBackend::product_id(Self, Int32) -> Int32?
+pub fn NativeBackend::set_rumble(Self, Int32, Double, Double, Int32) -> Bool
+pub fn NativeBackend::uuid_simple(Self, Int32) -> String
+pub fn NativeBackend::vendor_id(Self, Int32) -> Int32?
 
 pub struct NativeEvent {
   tag : NativeEventTag
-  id : Int
-  code : Int
+  id : Int32
+  code : Int32
   value : Double
   time_ms : Int64
 }
@@ -641,8 +641,8 @@ pub(all) enum ParserErrorKind {
 pub enum PowerInfo {
   Unknown
   Wired
-  Discharging(Int)
-  Charging(Int)
+  Discharging(Int32)
+  Charging(Int32)
   Charged
 }
 
@@ -654,13 +654,13 @@ pub fn Repeat::filter(Self, Event?, Gil) -> Event?
 pub fn Repeat::new() -> Self
 
 pub struct Replay {
-  after : Int
-  play_for : Int
-  with_delay : Int
+  after : Int32
+  play_for : Int32
+  with_delay : Int32
 }
-pub fn Replay::at(Self, Int) -> Double
+pub fn Replay::at(Self, Int32) -> Double
 pub fn Replay::default() -> Self
-pub fn Replay::dur(Self) -> Int
+pub fn Replay::dur(Self) -> Int32
 
 pub struct Ticks {
   ms : Int64
@@ -672,9 +672,9 @@ pub(all) enum Token {
   Uuid(Uuid)
   Platform(String)
   Name(String)
-  AxisMapping(Int, AxisOrBtn, AxisRange, AxisRange, Bool)
-  ButtonMapping(Int, AxisOrBtn, AxisRange)
-  HatMapping(Int, Int, AxisOrBtn, AxisRange)
+  AxisMapping(Int32, AxisOrBtn, AxisRange, AxisRange, Bool)
+  ButtonMapping(Int32, AxisOrBtn, AxisRange)
+  HatMapping(Int32, Int32, AxisOrBtn, AxisRange)
 }
 
 pub struct Uuid {
@@ -685,6 +685,6 @@ pub fn Uuid::parse(String) -> Self raise UuidError
 pub fn Uuid::simple(Self) -> String
 
 // Type aliases
-pub type Code = Int
+pub type Code = Int32
 
 // Traits
