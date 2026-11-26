@@ -87,24 +87,24 @@ pub enum DistanceModel {
   Linear(
     ref_distance~ : Double,
     rolloff_factor~ : Double,
-    max_distance~ : Double
+    max_distance~ : Double,
   )
   LinearClamped(
     ref_distance~ : Double,
     rolloff_factor~ : Double,
-    max_distance~ : Double
+    max_distance~ : Double,
   )
   Inverse(ref_distance~ : Double, rolloff_factor~ : Double)
   InverseClamped(
     ref_distance~ : Double,
     rolloff_factor~ : Double,
-    max_distance~ : Double
+    max_distance~ : Double,
   )
   Exponential(ref_distance~ : Double, rolloff_factor~ : Double)
   ExponentialClamped(
     ref_distance~ : Double,
     rolloff_factor~ : Double,
-    max_distance~ : Double
+    max_distance~ : Double,
   )
 }
 
