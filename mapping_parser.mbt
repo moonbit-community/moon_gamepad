@@ -84,7 +84,7 @@ fn Parser::new(mapping : String) -> Parser {
 fn next_comma_or_end(data : String, pos : Int32) -> Int32 {
   let n = data.length()
   for i in pos..<n {
-    if data.code_unit_at(i).to_int() == ','.to_int() {
+    if data[i].to_int() == ','.to_int() {
       return i
     }
   }
@@ -94,7 +94,7 @@ fn next_comma_or_end(data : String, pos : Int32) -> Int32 {
 ///|
 fn find_char(data : String, pos : Int32, end : Int32, needle : Char) -> Int32? {
   for i in pos..<end {
-    if data.code_unit_at(i).to_int() == needle.to_int() {
+    if data[i].to_int() == needle.to_int() {
       return Some(i)
     }
   }
@@ -265,8 +265,7 @@ fn Parser::parse_key_val(self : Parser) -> Token raise ParserError {
     ['+', 'a', .. rest] => {
       let mut body = rest.to_owned()
       let mut inv = false
-      if body.length() > 0 &&
-        body.code_unit_at(body.length() - 1).to_int() == '~'.to_int() {
+      if body.length() > 0 && body[body.length() - 1].to_int() == '~'.to_int() {
         inv = true
         body = body[0:body.length() - 1].to_owned()
       }
@@ -275,8 +274,7 @@ fn Parser::parse_key_val(self : Parser) -> Token raise ParserError {
     ['-', 'a', .. rest] => {
       let mut body = rest.to_owned()
       let mut inv = false
-      if body.length() > 0 &&
-        body.code_unit_at(body.length() - 1).to_int() == '~'.to_int() {
+      if body.length() > 0 && body[body.length() - 1].to_int() == '~'.to_int() {
         inv = true
         body = body[0:body.length() - 1].to_owned()
       }
@@ -285,8 +283,7 @@ fn Parser::parse_key_val(self : Parser) -> Token raise ParserError {
     ['a', .. rest] => {
       let mut body = rest.to_owned()
       let mut inv = false
-      if body.length() > 0 &&
-        body.code_unit_at(body.length() - 1).to_int() == '~'.to_int() {
+      if body.length() > 0 && body[body.length() - 1].to_int() == '~'.to_int() {
         inv = true
         body = body[0:body.length() - 1].to_owned()
       }
