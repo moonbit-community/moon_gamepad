@@ -581,7 +581,7 @@ fn index_of_substring(s : String, pat : String) -> Int32? {
   for i in 0..<(n - m + 1) {
     let mut ok = true
     for j in 0..<m {
-      if s.code_unit_at(i + j) != pat.code_unit_at(j) {
+      if s[i + j] != pat[j] {
         ok = false
         break
       }
@@ -596,7 +596,7 @@ fn index_of_substring(s : String, pat : String) -> Int32? {
 ///|
 fn find_first_comma(s : String) -> Int32? {
   for i in 0..<s.length() {
-    if s.code_unit_at(i).to_int() == ','.to_int() {
+    if s[i].to_int() == ','.to_int() {
       return Some(i)
     }
   }
@@ -648,7 +648,7 @@ fn trim_trailing_cr(line : String) -> String {
   if line.length() == 0 {
     return line
   }
-  let last = line.code_unit_at(line.length() - 1).to_int()
+  let last = line[line.length() - 1].to_int()
   if last == '\r'.to_int() {
     line[0:line.length() - 1].to_owned()
   } else {
